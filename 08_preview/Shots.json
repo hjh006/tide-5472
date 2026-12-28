@@ -1,0 +1,202 @@
+{
+  "masters": [
+    {
+      "file": "Silent.mp4",
+      "video": "H.264",
+      "width": 1280,
+      "height": 720,
+      "audio": false,
+      "frames": 336,
+      "fps": 24,
+      "start_pts": 0,
+      "time_base": "1/12288",
+      "last_pts": 171520,
+      "duration_seconds": 14.0,
+      "video_bps": 3019801,
+      "packet_hash_list_sha256": "544cdc07c856d82f3036c017dc8961ff58e7673a6423b7a29257d98aa98ce9b6"
+    },
+    {
+      "file": "Sound.mp4",
+      "video": "H.264",
+      "width": 1280,
+      "height": 720,
+      "audio": true,
+      "frames": 336,
+      "fps": 24,
+      "start_pts": 0,
+      "time_base": "1/12288",
+      "last_pts": 171520,
+      "duration_seconds": 14.0,
+      "video_bps": 3019801,
+      "packet_hash_list_sha256": "544cdc07c856d82f3036c017dc8961ff58e7673a6423b7a29257d98aa98ce9b6"
+    }
+  ],
+  "identical_video_packets": true,
+  "frames": 336,
+  "timecode": "24 fps, global frame 1 at zero, inclusive frame ranges",
+  "comparison": "RGB8 mean absolute channel difference in [0,255], before JPEG; source resampled with Lanczos for preview comparison. Sampled comparisons only.",
+  "shots": {
+    "S01": {
+      "first_frame": 1,
+      "last_frame": 96,
+      "preview": {
+        "file": "Preview.mp4",
+        "video": "H.264",
+        "width": 640,
+        "height": 360,
+        "audio": false,
+        "frames": 96,
+        "fps": 24,
+        "start_pts": 0,
+        "time_base": "1/12288",
+        "last_pts": 48640,
+        "duration_seconds": 4.0,
+        "video_bps": 413062,
+        "packet_hash_list_sha256": "5bb7ad5b4e927166476775015ae343edbbf1bae0929c6b608b00b878674989f2"
+      },
+      "decoded_count": 96,
+      "samples": [
+        {
+          "global_frame": 1,
+          "local_frame": 1,
+          "source_timecode": "00:00:00:00",
+          "input": "04_render/S01/F_0001.png",
+          "source_sha256": "0caa5136ec4c5424ca94d7bd81a42811ac6a9b15623f91448cfaf949d85e6b23",
+          "master_rgb8_mae": 0.8449,
+          "preview_rgb8_mae": 1.2037
+        },
+        {
+          "global_frame": 48,
+          "local_frame": 48,
+          "source_timecode": "00:00:01:23",
+          "input": "04_render/S01/F_0048.png",
+          "source_sha256": "6aedf752311ee6a52ebf36b6f5621a72e5c62e705166e396f243d15434f01be4",
+          "master_rgb8_mae": 0.8749,
+          "preview_rgb8_mae": 0.9991
+        },
+        {
+          "global_frame": 96,
+          "local_frame": 96,
+          "source_timecode": "00:00:03:23",
+          "input": "04_render/S01/F_0096.png",
+          "source_sha256": "2c5c0fb2214a8d18c582e66f806d30c805851c978c3a22a4d5186ebae1119961",
+          "master_rgb8_mae": 0.9268,
+          "preview_rgb8_mae": 1.1504
+        }
+      ],
+      "sha256": {
+        "Contact.jpg": "1930758ef0a90805c00d27ce2922ffd76ea0638ccefbe91f9b8c502120632016",
+        "FrameMatch.jpg": "1856385e9911d0cbdd3c3412b60e1c4f67c1714a55fb27bec5d635a9fac9b235",
+        "Preview.mp4": "6a5c4e660b1aee06f0b08cfd5cb96eaab7f7acd1e8b0e5e533bab5a3224f2b57"
+      }
+    },
+    "S02": {
+      "first_frame": 97,
+      "last_frame": 216,
+      "preview": {
+        "file": "Preview.mp4",
+        "video": "H.264",
+        "width": 640,
+        "height": 360,
+        "audio": false,
+        "frames": 120,
+        "fps": 24,
+        "start_pts": 0,
+        "time_base": "1/12288",
+        "last_pts": 60928,
+        "duration_seconds": 5.0,
+        "video_bps": 429920,
+        "packet_hash_list_sha256": "683315127dc98887745c3df48712eb8bcd7d1de40950235b24825c337073885a"
+      },
+      "decoded_count": 120,
+      "samples": [
+        {
+          "global_frame": 97,
+          "local_frame": 1,
+          "source_timecode": "00:00:04:00",
+          "input": "04_render/S02/F_0097.png",
+          "source_sha256": "03b23e1bce8983214a3998f4996ce64272e25981b68e108e6b293c5f5bafe375",
+          "master_rgb8_mae": 1.1434,
+          "preview_rgb8_mae": 2.024
+        },
+        {
+          "global_frame": 156,
+          "local_frame": 60,
+          "source_timecode": "00:00:06:11",
+          "input": "04_render/S02/F_0156.png",
+          "source_sha256": "f6f1ff7d2c495213eaba8115701afc890cdf42b993353f4f8b760a0dfe402f92",
+          "master_rgb8_mae": 1.233,
+          "preview_rgb8_mae": 1.5932
+        },
+        {
+          "global_frame": 216,
+          "local_frame": 120,
+          "source_timecode": "00:00:08:23",
+          "input": "04_render/S02/F_0216.png",
+          "source_sha256": "357d8d231ae1b3eb93a062161d1fd22435deeadcb50d7b9457779957a6f1e7e1",
+          "master_rgb8_mae": 1.1785,
+          "preview_rgb8_mae": 1.5466
+        }
+      ],
+      "sha256": {
+        "Contact.jpg": "7474f1b07b0fce86d25d03271f8ffe13d7e938d79ebe97133282cf8ef278fedd",
+        "FrameMatch.jpg": "1d9bfedf431762cd49425aebfb2786ee7041cb5e3cd27de128282b85b37dfa48",
+        "Preview.mp4": "8cb2802aaab84f97310af85649c7ca8298f1b758e82bfa049a93febd0b8151dc"
+      }
+    },
+    "S03": {
+      "first_frame": 217,
+      "last_frame": 336,
+      "preview": {
+        "file": "Preview.mp4",
+        "video": "H.264",
+        "width": 640,
+        "height": 360,
+        "audio": false,
+        "frames": 120,
+        "fps": 24,
+        "start_pts": 0,
+        "time_base": "1/12288",
+        "last_pts": 60928,
+        "duration_seconds": 5.0,
+        "video_bps": 391492,
+        "packet_hash_list_sha256": "e353b2b687842b4cf966392740e8f9f039aae08e365f1ff9b432bcd7daba2e5d"
+      },
+      "decoded_count": 120,
+      "samples": [
+        {
+          "global_frame": 217,
+          "local_frame": 1,
+          "source_timecode": "00:00:09:00",
+          "input": "04_render/S03/F_0217.png",
+          "source_sha256": "fd1a8d8dde90646947e8ecea4d7a1ba54e3155560879e7956ac58da18941c670",
+          "master_rgb8_mae": 0.927,
+          "preview_rgb8_mae": 1.2522
+        },
+        {
+          "global_frame": 276,
+          "local_frame": 60,
+          "source_timecode": "00:00:11:11",
+          "input": "04_render/S03/F_0276.png",
+          "source_sha256": "202afa7cafa91897a29cd31c1d5f775bdea07e77851ffb4eaa3137ee35b3f059",
+          "master_rgb8_mae": 0.9619,
+          "preview_rgb8_mae": 0.9843
+        },
+        {
+          "global_frame": 336,
+          "local_frame": 120,
+          "source_timecode": "00:00:13:23",
+          "input": "04_render/S03/F_0336.png",
+          "source_sha256": "f7cd01b020a8cd82dd8ee024efbb2a2b22d250dd17bc12f72c40aaec8758dce5",
+          "master_rgb8_mae": 0.9851,
+          "preview_rgb8_mae": 0.9804
+        }
+      ],
+      "sha256": {
+        "Contact.jpg": "31714415558f98aa478ecf2b5183f5d62c845650a248a232199832a26ac7821b",
+        "FrameMatch.jpg": "856df18161cb6446d20ea581b0d02641bbad23d8b73a7ff9c84746a4d8235847",
+        "Preview.mp4": "b9cab6b7a5600ec427051606c9e0db45b3883b039ce9a8fbe5e1979202920bae"
+      }
+    }
+  }
+}
