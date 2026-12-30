@@ -1,3 +1,11 @@
+# Tide V2 · 最新修订交付（#5472）
+
+**请以 [V2 正式 Release](https://github.com/hjh006/tide-5472/releases/tag/v2.0.0) 为主进行复核。** [新版交付说明](V2-DELIVERY.md)；[V1 固定历史版本](https://github.com/hjh006/tide-5472/tree/decf44e534aa9c3e9358f4fe5d834561384fcd34)。
+
+V2 改进刷毛微距、原创建模细节、机身材质与直立充电底座构图，包含 20 个附件及 15 个 ZIP 分卷。页面公布的 SHA-256 与本地检验记录 20/20 一致。请下载全部 ZIP 到同一空目录解压并按包内 README 验证。旧版说明以下仅供历史追溯。
+
+---
+
 # 电动牙刷 · Tide
 
 先看 `07_output/Sound.mp4` 或无音轨的 `07_output/Silent.mp4`。两版复用同一条 H.264 视频流，时长 14.000 秒，1280 × 720，24 fps。音效是原创非音乐设计，不表示实物声音。
