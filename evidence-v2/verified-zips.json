@@ -1,0 +1,133 @@
+{
+  "suite": "Tide-5472-V2-Suite.zip",
+  "sha256": "b7c9908a116cd8f9347737bc3ba74dee4b3c34fb4edc64afa694d148f4378851",
+  "bytes": 24383147,
+  "frames": [
+    {
+      "name": "Tide-5472-V2-Frames-0001-0024.zip",
+      "sha256": "f47e3dc003ea67b57e58da0209ed0fe224f31058d153b4c33b7efd701a71bc37",
+      "bytes": 55675846,
+      "first": 1,
+      "last": 24,
+      "count": 24,
+      "seconds": 13.05
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0025-0048.zip",
+      "sha256": "93a28f0b9a0d86255a343b1bbab5a0112a091fde2554ead4d7346f4e324eb8a5",
+      "bytes": 54637481,
+      "first": 25,
+      "last": 48,
+      "count": 24,
+      "seconds": 11.6
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0049-0072.zip",
+      "sha256": "f8e53dc05832353c3726d3d9991ab550269a23b89a9740441503098a07536211",
+      "bytes": 53310679,
+      "first": 49,
+      "last": 72,
+      "count": 24,
+      "seconds": 10.89
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0073-0096.zip",
+      "sha256": "d5da889203c9971ca55c2a4ea1b924c86fe1a99291e760e22ba865bc38bd6a75",
+      "bytes": 53951530,
+      "first": 73,
+      "last": 96,
+      "count": 24,
+      "seconds": 13.4
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0097-0120.zip",
+      "sha256": "85df457d7eb9cb61c598645038ec36376bee00a666be76f6495650659d7959cd",
+      "bytes": 70526944,
+      "first": 97,
+      "last": 120,
+      "count": 24,
+      "seconds": 13.1
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0121-0144.zip",
+      "sha256": "6b4a492ab6fcf397fb944485e9da199ad80a00e86bc92feaee5ed44dddb04926",
+      "bytes": 69777647,
+      "first": 121,
+      "last": 144,
+      "count": 24,
+      "seconds": 14.94
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0145-0168.zip",
+      "sha256": "c49bed4533f24ba4874af36740b5345e984177b3f2b0d07419198e19abd863ca",
+      "bytes": 68001619,
+      "first": 145,
+      "last": 168,
+      "count": 24,
+      "seconds": 11.35
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0169-0192.zip",
+      "sha256": "26bf82f056d69bbdf67c6f4f0742bee5c7c5ee82a53f1b09ef04110446b5c460",
+      "bytes": 65700209,
+      "first": 169,
+      "last": 192,
+      "count": 24,
+      "seconds": 14.02
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0193-0216.zip",
+      "sha256": "6687c3b39d63dd2cda8ca0e825b0ce1114a289a499bfb53f8770f07d2cdc0ea9",
+      "bytes": 64103308,
+      "first": 193,
+      "last": 216,
+      "count": 24,
+      "seconds": 15.81
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0217-0240.zip",
+      "sha256": "9903b7f09d9edb95034a183e34af48a5dd8fa3dabe4ac258e3c6c967a2bc3ded",
+      "bytes": 62497141,
+      "first": 217,
+      "last": 240,
+      "count": 24,
+      "seconds": 11.31
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0241-0264.zip",
+      "sha256": "e23b3c24a2817066bedd4ae5b4c0b750e7c3e8030bae5f78f568e5d17cbb4a36",
+      "bytes": 62680853,
+      "first": 241,
+      "last": 264,
+      "count": 24,
+      "seconds": 11.68
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0265-0288.zip",
+      "sha256": "5cc078e1fe58aa3330b8ad48dcf9611788d101742937847ba99cadc534b3968a",
+      "bytes": 61690895,
+      "first": 265,
+      "last": 288,
+      "count": 24,
+      "seconds": 12.78
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0289-0312.zip",
+      "sha256": "6b42bc1410b4e8d79e444c4ff31ef40dc993219a4f31c319aaca29325f29e520",
+      "bytes": 59667705,
+      "first": 289,
+      "last": 312,
+      "count": 24,
+      "seconds": 11.68
+    },
+    {
+      "name": "Tide-5472-V2-Frames-0313-0336.zip",
+      "sha256": "609e1e33b0a40b2595659ae730d62c89b81eaa9f8fdfb6dfc34f3db4b286e507",
+      "bytes": 59321213,
+      "first": 313,
+      "last": 336,
+      "count": 24,
+      "seconds": 10.8
+    }
+  ]
+}

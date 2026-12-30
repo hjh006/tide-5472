@@ -1,0 +1,9 @@
+item,evidence,verification,status
+广告与计价,07_output/Sound.mp4 + Silent.mp4,14秒 × 25元/秒 = 350元，平台项目金额 US$48.53，按实际协议结算,技术自查，客户待确认
+可编辑场景,01_project/Tide.blend,Blender 4.3.2，逐镜动画轨迹见 09_evidence/Reopen.json,同机独立重开
+模型与素材,02_assets、reference-to-model.md,工程内嵌网格与程序材质,无外链图像依赖
+仿真,03_cache,本片未使用外部仿真缓存,不适用
+渲染,04_render、09_evidence/Render.csv、Rerender.csv,336 帧 CRC、16 位 RGB、每镜首中尾重渲与原 RGB 值比较,像素匹配
+剪辑与音效,05_edit/Assembly.blend、06_audio,相对路径，双版同图、PCM 源及音效脚本,见 08_preview/Checks.json
+预览与说明,08_preview、manifest.json、shotlist.csv,逐镜小样、联系表与同帧图,本地核验
+权属与委托对应,RIGHTS.md、BOM.csv、RightsFiles.csv、SHA256SUMS,文件和来源逐项列明，不代替双方签章,以实际书面约定为准

@@ -1,0 +1,58 @@
+{
+  "order": "5472",
+  "version": "V2",
+  "release": "https://github.com/hjh006/tide-5472/releases/tag/v2.0.0",
+  "release_tag_commit": "6286b4480153a6d9c89cacd18ce9ee38a206ec15",
+  "suite_sha256": "b7c9908a116cd8f9347737bc3ba74dee4b3c34fb4edc64afa694d148f4378851",
+  "scope": "仅依实际约定的商业广告用途及可授予权利。保留原 RIGHTS.md 的所有边界。此索引不代签或扩大许可。",
+  "files": {
+    "project": {
+      "path": "01_project/Tide.blend",
+      "sha256": "19d4605ba815c71bdc9f6ac9845487250543ea13f5f87d27791616780705257c"
+    },
+    "terms": {
+      "path": "RIGHTS.md",
+      "sha256": "fc5272ad4b533956e703329519cb6e83f3349e1980668a7ce19d2cc4ce3f796d"
+    },
+    "inventory": {
+      "path": "RightsFiles.csv",
+      "sha256": "678502f0bc40e70993dec42ef58ee7c012cb711751389d53d322a6c57f852921"
+    },
+    "source_and_tools": {
+      "path": "BOM.csv",
+      "sha256": "36fc29b87e72c47fa7e66e08d0dca3081eb47ce138dc44e1370fdfd7149ce381"
+    },
+    "observational_references": {
+      "path": "reference-to-model.md",
+      "sha256": "f444a1be33c64cb372126161f0263a1d201d233f74696d7e922dc591a3a63350"
+    },
+    "release_manifest": {
+      "path": "manifest.json",
+      "sha256": "823e71ac75791ac203b43346c7d2c80bcdd5e57862baf2279927ec37d20aba0d"
+    },
+    "editing": {
+      "path": "05_edit/Assembly.blend",
+      "sha256": "424fe0fca6c3371b8ce00c0a01eda139efda3b461fd4efddbee56a37451a4dca"
+    },
+    "sound": {
+      "path": "06_audio/Sound.wav",
+      "sha256": "a8ec38afa9613cf6fe4a35b4cc1517c5487281c112e6d200d94fad8c21ad6841"
+    },
+    "audio_source": {
+      "path": "06_audio/sonic.py",
+      "sha256": "ddc2ddb2dd31dc5ba36a76c622e2fcd9cd4e2753f5e56c03a052e4bdb15ee95b"
+    },
+    "silent_master": {
+      "path": "07_output/Silent.mp4",
+      "sha256": "73c50a6b23ca926eee13431474b5bb39a1e5203a6bf48390c6fd8ffad6c0ea15"
+    },
+    "sound_master": {
+      "path": "07_output/Sound.mp4",
+      "sha256": "0465a260d6beb4c38aa0c4c9a5c98c45b730741a37a9345910a762a9523d6382"
+    },
+    "preview": {
+      "path": "08_preview/Timeline.jpg",
+      "sha256": "24d79c855a81d73b8ac3edcd2a0d1290f3b8bae1e9ec3cc10f92e345dd482151"
+    }
+  }
+}

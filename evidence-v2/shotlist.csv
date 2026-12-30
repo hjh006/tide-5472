@@ -1,0 +1,4 @@
+shot,first,last_inclusive,duration_s,action,camera,render,review,rerender_frames
+S01,1,96,4.0,S01 以暗场轮廓引出细长刷柄，沿握持区展示防滑纹理和外壳接缝。,Orbit,04_render/S01/F_####.png,08_preview/S01/Preview.mp4,1 48 96
+S02,97,216,5.0,S02 镜头移至刷头，近摄分色刷毛、束间空隙和圆润的毛尖。,Orbit.001,04_render/S02/F_####.png,08_preview/S02/Preview.mp4,97 156 216
+S03,217,336,5.0,S03 镜头沿直立的刷柄与充电底座缓慢环绕，收至完整产品构图。,Orbit.002,04_render/S03/F_####.png,08_preview/S03/Preview.mp4,217 276 336

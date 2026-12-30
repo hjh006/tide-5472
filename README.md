@@ -1,3 +1,5 @@
+**#5472 · [从此处核对 V2 的清单、权属、逐镜预览与复验数据](evidence-v2/README.md)**　[直接看时间线](https://github.com/hjh006/tide-5472/releases/download/v2.0.0/Tide-5472-V2-Timeline.jpg)。请以 V2 发行附件为准，旧版文件保留供回溯。
+
 # Tide V2 · 最新修订交付（#5472）
 
 **请以 [V2 正式 Release](https://github.com/hjh006/tide-5472/releases/tag/v2.0.0) 为主进行复核。** [新版交付说明](V2-DELIVERY.md)；[V1 固定历史版本](https://github.com/hjh006/tide-5472/tree/decf44e534aa9c3e9358f4fe5d834561384fcd34)。

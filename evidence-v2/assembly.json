@@ -1,0 +1,26 @@
+[
+  {
+    "start": 1,
+    "end_exclusive": 97,
+    "directory": "04_render/S01",
+    "names_checked": 96
+  },
+  {
+    "start": 1,
+    "end_exclusive": 337,
+    "audio": "06_audio/Sound.wav",
+    "names_checked": 0
+  },
+  {
+    "start": 97,
+    "end_exclusive": 217,
+    "directory": "04_render/S02",
+    "names_checked": 120
+  },
+  {
+    "start": 217,
+    "end_exclusive": 337,
+    "directory": "04_render/S03",
+    "names_checked": 120
+  }
+]
